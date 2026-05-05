@@ -1,0 +1,14 @@
+E:\Programacion -II -Q2-2026\TareaBiblioteca\bin\Debug\net10.0\TareaBiblioteca.exe
+E:\Programacion -II -Q2-2026\TareaBiblioteca\bin\Debug\net10.0\TareaBiblioteca.deps.json
+E:\Programacion -II -Q2-2026\TareaBiblioteca\bin\Debug\net10.0\TareaBiblioteca.runtimeconfig.json
+E:\Programacion -II -Q2-2026\TareaBiblioteca\bin\Debug\net10.0\TareaBiblioteca.dll
+E:\Programacion -II -Q2-2026\TareaBiblioteca\bin\Debug\net10.0\TareaBiblioteca.pdb
+E:\Programacion -II -Q2-2026\TareaBiblioteca\obj\Debug\net10.0\TareaBiblioteca.GeneratedMSBuildEditorConfig.editorconfig
+E:\Programacion -II -Q2-2026\TareaBiblioteca\obj\Debug\net10.0\TareaBiblioteca.AssemblyInfoInputs.cache
+E:\Programacion -II -Q2-2026\TareaBiblioteca\obj\Debug\net10.0\TareaBiblioteca.AssemblyInfo.cs
+E:\Programacion -II -Q2-2026\TareaBiblioteca\obj\Debug\net10.0\TareaBiblioteca.csproj.CoreCompileInputs.cache
+E:\Programacion -II -Q2-2026\TareaBiblioteca\obj\Debug\net10.0\TareaBiblioteca.dll
+E:\Programacion -II -Q2-2026\TareaBiblioteca\obj\Debug\net10.0\refint\TareaBiblioteca.dll
+E:\Programacion -II -Q2-2026\TareaBiblioteca\obj\Debug\net10.0\TareaBiblioteca.pdb
+E:\Programacion -II -Q2-2026\TareaBiblioteca\obj\Debug\net10.0\TareaBiblioteca.genruntimeconfig.cache
+E:\Programacion -II -Q2-2026\TareaBiblioteca\obj\Debug\net10.0\ref\TareaBiblioteca.dll
